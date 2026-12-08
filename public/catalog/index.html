@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Catalog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Campus Marketplace</h1>
+        <a href="../index.html">Home</a>
+    </header>
+
+    <main>
+        <h2>Product Catalog</h2>
+
+        <div id="error-banner"></div>
+
+        <div class="filters">
+            <input type="text" id="search" placeholder="Search products">
+
+            <select id="categories">
+                <option value="">All Categories</option>
+            </select>
+
+            <button id="search-button">Search</button>
+        </div>
+
+        <div id="products"></div>
+
+        <div id="details" hidden></div>
+    </main>
+
+    <script src="../app.js"></script>
+    <script src="catalog.js"></script>
+
+</body>
+</html>
